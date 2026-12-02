@@ -19,9 +19,9 @@ jobs:
       - name: Build APK
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug
+          ./gradlew :app:assembleFullDebug
 
       - uses: actions/upload-artifact@v4
         with:
           name: Nuvio-Mod-APK
-          path: '**/build/outputs/apk/debug/*.apk'
+          path: '**/build/outputs/apk/full/debug/*.apk'
